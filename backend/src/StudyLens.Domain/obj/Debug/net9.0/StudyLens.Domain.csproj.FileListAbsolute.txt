@@ -1,0 +1,11 @@
+D:\proje\focus-lens\backend\src\StudyLens.Domain\bin\Debug\net9.0\StudyLens.Domain.deps.json
+D:\proje\focus-lens\backend\src\StudyLens.Domain\bin\Debug\net9.0\StudyLens.Domain.dll
+D:\proje\focus-lens\backend\src\StudyLens.Domain\bin\Debug\net9.0\StudyLens.Domain.pdb
+D:\proje\focus-lens\backend\src\StudyLens.Domain\obj\Debug\net9.0\StudyLens.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\proje\focus-lens\backend\src\StudyLens.Domain\obj\Debug\net9.0\StudyLens.Domain.AssemblyInfoInputs.cache
+D:\proje\focus-lens\backend\src\StudyLens.Domain\obj\Debug\net9.0\StudyLens.Domain.AssemblyInfo.cs
+D:\proje\focus-lens\backend\src\StudyLens.Domain\obj\Debug\net9.0\StudyLens.Domain.csproj.CoreCompileInputs.cache
+D:\proje\focus-lens\backend\src\StudyLens.Domain\obj\Debug\net9.0\StudyLens.Domain.dll
+D:\proje\focus-lens\backend\src\StudyLens.Domain\obj\Debug\net9.0\refint\StudyLens.Domain.dll
+D:\proje\focus-lens\backend\src\StudyLens.Domain\obj\Debug\net9.0\StudyLens.Domain.pdb
+D:\proje\focus-lens\backend\src\StudyLens.Domain\obj\Debug\net9.0\ref\StudyLens.Domain.dll
